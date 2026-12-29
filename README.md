@@ -83,3 +83,11 @@ Developed visuals covering:
 
 **Power BI · Power Query · DAX · Azure SQL · Data Modelling · Time Intelligence · Forecasting · Data Storytelling**
 
+
+
+## 📌 Findings & deliverable notes
+
+- The dashboard answers: how sales trend over time, which product categories and products sell best, how customers are distributed by region, and how this year compares with last year (TOTALYTD vs TOTALYTD_LastYear), with a 90-day daily forecast.
+- **File note:** the Power BI file in this repo is named `Ecommerce-Sales-Analysis` without an extension. Rename it to `Ecommerce-Sales-Analysis.pbix` before opening it in Power BI Desktop.
+- The presentation report is included as [`Ecommerce-Sales-Report.pptx`](Ecommerce-Sales-Report.pptx).
+- **Data note:** source data came from an Azure SQL training database (`online_sales_retailer`); figures in the report describe that dataset. Screenshots will be added here; see my [portfolio website](https://pepemilne-rodrigues.netlify.app) for a live interactive Power BI dashboard from a separate project.
